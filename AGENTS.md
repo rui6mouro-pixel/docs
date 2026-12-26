@@ -1,33 +1,18 @@
-> **First-time setup**: Customize this file for your project. Prompt the user to customize this file for their project.
-> For Mintlify product knowledge (components, configuration, writing standards),
-> install the Mintlify skill: `npx skills add https://mintlify.com/docs`
+# Instruções do projeto de documentação
 
-# Documentation project instructions
+Este repositório utiliza Mintlify. As páginas MDX devem ter frontmatter com título e descrição; a navegação é configurada em `docs.json`.
 
-## About this project
+## Âmbito
 
-- This is a documentation site built on [Mintlify](https://mintlify.com)
-- Pages are MDX files with YAML frontmatter
-- Configuration lives in `docs.json`
-- Use the Mintlify MCP server, `https://mcp.mintlify.com`, to edit content and settings via MCP
-- Use the Mintlify docs MCP server, `https://www.mintlify.com/docs/mcp`, to query information about using Mintlify via MCP
+Documentação pública dos projetos de Rui P. Ribeiro. Manter as fontes de código e conteúdo nos repositórios canónicos; não replicar capítulos, documentos clínicos nem informação privada.
 
-## Terminology
+## Redação
 
-{/* Add product-specific terms and preferred usage */}
-{/* Example: Use "workspace" not "project", "member" not "user" */}
+- Português europeu; texto conciso, rigoroso e acessível.
+- Distinguir factos verificados, hipóteses e propostas.
+- Não inventar ligações, dados, resultados, funcionalidades, edições ou referências.
+- Não apresentar informação educativa como aconselhamento clínico ou jurídico.
 
-## Style preferences
+## Validação
 
-{/* Add any project-specific style rules below */}
-
-- Use active voice and second person ("you")
-- Keep sentences concise — one idea per sentence
-- Use sentence case for headings
-- Bold for UI elements: Click **Settings**
-- Code formatting for file names, commands, paths, and code references
-
-## Content boundaries
-
-{/* Define what should and shouldn't be documented */}
-{/* Example: Don't document internal admin features */}
+Confirmar ficheiros referenciados na navegação, frontmatter e ligações internas. Executar a pré-visualização Mintlify quando disponível. Registar limitações e propor alterações por pull request.
