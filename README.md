@@ -1,55 +1,20 @@
-# Mintlify Starter Kit
+# Documentação dos projetos de Rui P. Ribeiro
 
-Use the starter kit to get your docs deployed and ready to customize.
+Proposta de utilização deste repositório Mintlify: documentação pública dos projetos e indicação da localização canónica de cada implementação, evitando duplicação de conteúdo clínico e bibliográfico.
 
-Click the green **Use this template** button at the top of this repo to copy the Mintlify starter kit. The starter kit contains examples with
+## Desenvolvimento
 
-- Guide pages
-- Navigation
-- Customizations
-- API reference pages
-- Use of popular components
+As páginas estão em MDX, a configuração em `docs.json`.
 
-**[Follow the full quickstart guide](https://starter.mintlify.com/quickstart)**
-
-## AI-assisted writing
-
-Set up your AI coding tool to work with Mintlify:
-
-```bash
-npx skills add https://mintlify.com/docs
-```
-
-This command installs Mintlify's documentation skill for your configured AI tools like Claude Code, Cursor, Windsurf, and others. The skill includes component reference, writing standards, and workflow guidance.
-
-See the [AI tools guides](/ai-tools) for tool-specific setup.
-
-## Development
-
-Install the [Mintlify CLI](https://www.npmjs.com/package/mint) to preview your documentation changes locally. To install, use the following command:
-
-```
+```sh
 npm i -g mint
-```
-
-Run the following command at the root of your documentation, where your `docs.json` is located:
-
-```
 mint dev
 ```
 
-View your local preview at `http://localhost:3000`.
+A pré-visualização local permite verificar o conteúdo antes de enviar uma pull request. Consultar a [documentação Mintlify](https://mintlify.com/docs) para instalação e publicação.
 
-## Publishing changes
+A existência deste repositório não comprova que haja um domínio publicado. Confirmar a integração de alojamento separadamente.
 
-Install our GitHub app from your [dashboard](https://dashboard.mintlify.com/settings/organization/github-app) to propagate changes from your repo to your deployment. Changes are deployed to production automatically after pushing to the default branch.
+## Conteúdo
 
-## Need help?
-
-### Troubleshooting
-
-- If your dev environment isn't running: Run `mint update` to ensure you have the most recent version of the CLI.
-- If a page loads as a 404: Make sure you are running in a folder with a valid `docs.json`.
-
-### Resources
-- [Mintlify documentation](https://mintlify.com/docs)
+Não incluir dados de saúde, manuscritos privados, dados de terceiros ou credenciais. Para informação clínica e jurídica, identificar a fonte e não substituir avaliação profissional. A informação específica de cada aplicação mantém-se no respetivo repositório.
